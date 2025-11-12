@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gemini AI Showcase",
+  "description": "A modern web application demonstrating the diverse capabilities of the Gemini API, including text and image generation, video analysis and creation, real-time voice conversations, and more.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

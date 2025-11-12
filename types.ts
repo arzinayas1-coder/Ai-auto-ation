@@ -1,0 +1,15 @@
+export enum Feature {
+  FAST_AI_RESPONSES = 'Fast AI Responses',
+  THINK_MORE = 'Think More',
+  GOOGLE_SEARCH = 'Google Search',
+  GOOGLE_MAPS = 'Google Maps',
+  IMAGE_ANALYSIS = 'Image Analysis',
+  IMAGE_GENERATION = 'Image Generation',
+  IMAGE_EDITING = 'Image Editing',
+  VIDEO_GENERATION = 'Video Generation',
+  VIDEO_ANIMATION = 'Video Animation',
+  VIDEO_ANALYSIS = 'Video Analysis',
+  TTS = 'Text-to-Speech (TTS)',
+  AUDIO_TRANSCRIPTION = 'Audio Transcription',
+  LIVE_CONVERSATION = 'Live Conversation',
+}
